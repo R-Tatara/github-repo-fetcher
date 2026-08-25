@@ -1,0 +1,15 @@
+[project]
+name = "github-repo-fetcher"
+version = "0.1.0"
+description = "GitHub repository metadata fetcher"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pygithub>=2.10.0",
+]
+license = { text = "MIT" }
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.4",
+]
